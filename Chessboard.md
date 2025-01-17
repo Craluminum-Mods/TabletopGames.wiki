@@ -1,6 +1,6 @@
 <img src="https://i.imgur.com/FbiUINL.png" width="384" />
 
-Used to play [Chess](https://en.wikipedia.org/wiki/Chess).
+Used to play [Chess](https://en.wikipedia.org/wiki/Chess) and [Checkers](https://en.wikipedia.org/wiki/Checkers).
 
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
