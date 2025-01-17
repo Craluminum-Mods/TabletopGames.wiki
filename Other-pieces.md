@@ -18,10 +18,10 @@ Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.
 
 
 
-### Go stone
-<img src="https://i.imgur.com/ADxguPV.png" width="128" />
+### Shogi piece
+<img src="https://i.imgur.com/p1YevNk.png" width="128" />
 
-Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.wikipedia.org/wiki/Gomoku), [Renju](https://en.wikipedia.org/wiki/Renju) and their variants.
+Used to play [Shogi](https://en.wikipedia.org/wiki/Shogi) and its variants.
 
 
 
