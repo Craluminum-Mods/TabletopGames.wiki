@@ -2,7 +2,6 @@
 
 
 ### Content
-* [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
 * [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
 * Boards
   * [Backgammon board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Backgammon-board)
@@ -13,3 +12,4 @@
 * Pieces
   * [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
+* [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
