@@ -4,6 +4,10 @@
 ### Content
 * [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
 * [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
+* Boards
+  * [Chessboard / checkerboard](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chessboard)
+  * [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
+  * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * Pieces
   * [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
