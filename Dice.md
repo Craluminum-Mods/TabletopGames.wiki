@@ -1,4 +1,4 @@
-Can be made from any wood or stone in tool modes of Tabletop pieces Schematic.
+Can be made from any wood or stone by using [Tabletop pieces Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic#tabletop-pieces-schematic).
 
 Die type and color of the dots or numbers can be changed in _**tool modes**_.
 
