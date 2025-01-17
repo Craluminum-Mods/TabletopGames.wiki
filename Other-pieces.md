@@ -21,6 +21,8 @@ Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.
 ### Shogi piece
 <img src="https://i.imgur.com/p1YevNk.png" width="128" />
 
+[Kanji](https://en.wikipedia.org/wiki/Kanji) characters are used to define pieces.
+
 Used to play [Shogi](https://en.wikipedia.org/wiki/Shogi) and its variants.
 
 
