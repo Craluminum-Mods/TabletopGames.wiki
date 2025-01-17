@@ -4,7 +4,9 @@
 ## Tabletop pieces schematic
 <img src="https://i.imgur.com/gdk1p1t.png" width="128" />
 
-Made by placing a parchment on the ground, then interacting with any pigment.
+Used for creating all possible pieces.
+
+Made by interacting with any pigment on parchment placed on the ground.
 
 Pieces are created in _**tool modes**_.
 
