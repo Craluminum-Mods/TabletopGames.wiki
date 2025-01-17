@@ -4,7 +4,7 @@ Used to play [Nine men's morris](https://en.wikipedia.org/wiki/Nine_men%27s_morr
 
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
-Board size can be changed in _**tool modes**_.
+Board size and color of the lines can be changed in _**tool modes**_.
 
 Sizes:
 * Three men's morris
