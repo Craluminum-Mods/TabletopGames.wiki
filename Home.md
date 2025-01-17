@@ -14,3 +14,7 @@
 * ### Other items
   * [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
   * [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
+
+## Crafting mechanics
+  * [In-world crafting](https://github.com/Craluminum-Mods/TabletopGames/wiki/In-world-crafting)
+  * [Advanced tool modes](https://github.com/Craluminum-Mods/TabletopGames/wiki/Advanced-tool-modes)
