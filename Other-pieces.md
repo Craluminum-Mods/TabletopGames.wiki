@@ -7,7 +7,7 @@ Type of some pieces can be changed in _**tool modes**_.
 ### Checker piece
 <img src="https://i.imgur.com/PPDxxQv.png" width="128" />
 
-Used to play [Checkers](https://en.wikipedia.org/wiki/Checkers).
+Used to play [Checkers](https://en.wikipedia.org/wiki/Checkers) and [Backgammon](https://en.wikipedia.org/wiki/Backgammon).
 
 
 
