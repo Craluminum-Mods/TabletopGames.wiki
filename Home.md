@@ -3,13 +3,14 @@
 ## Content
 * ### [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
 * ### Boards
-  * #### [Backgammon board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Backgammon-board)
-  * #### [Chessboard / checkerboard](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chessboard)
-  * #### [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
-  * #### [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
-  * #### [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
+  * [Backgammon board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Backgammon-board)
+  * [Chessboard / checkerboard](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chessboard)
+  * [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
+  * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
+  * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * ### Pieces
-  * #### [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
-  * #### [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
-* ### [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
-* ### [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
+  * [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
+  * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
+* ### Other items
+* [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
+* [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
