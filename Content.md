@@ -12,7 +12,7 @@ Generates random values from 1 to 6 when rolled or placed on the board.
 
 Commonly used to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon).
 
-## Doubling Cube Dice
+## Doubling Dice
 <img src="https://imgur.com/Ic7uQDS.png" width="128" />
 
 Also known as D6 dice.
