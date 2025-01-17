@@ -1,4 +1,4 @@
-Every die can be made from any wood or stone in tool modes of Tabletop pieces Schematic.
+Can be made from any wood or stone in tool modes of Tabletop pieces Schematic.
 
 Die type and color of the dots or numbers can be changed in _**tool modes**_.
 
