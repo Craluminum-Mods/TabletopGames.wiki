@@ -1,1 +1,1 @@
-test
+[test](https://github.com/anegostudios/VintageStory-Issues/issues)
