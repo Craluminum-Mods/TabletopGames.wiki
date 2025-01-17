@@ -1,4 +1,4 @@
-Can be made from any wood or stone in tool modes of Tabletop pieces Schematic.
+Can be made from any wood or stone in tool modes of [Tabletop pieces Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic#tabletop-pieces-schematic).
 
 Type of some pieces can be changed in _**tool modes**_.
 
