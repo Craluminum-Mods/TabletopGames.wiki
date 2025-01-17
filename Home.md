@@ -1,1 +1,1 @@
-* [Contributors](https://github.com/Craluminum-Mods/TabletopGames/wiki/Contributors)
+[Contributors](https://github.com/Craluminum-Mods/TabletopGames/wiki/Contributors)
