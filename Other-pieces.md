@@ -15,3 +15,13 @@ Used to play [Checkers](https://en.wikipedia.org/wiki/Checkers).
 <img src="https://i.imgur.com/ADxguPV.png" width="128" />
 
 Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.wikipedia.org/wiki/Gomoku), [Renju](https://en.wikipedia.org/wiki/Renju) and their variants.
+
+
+
+### Go stone
+<img src="https://i.imgur.com/ADxguPV.png" width="128" />
+
+Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.wikipedia.org/wiki/Gomoku), [Renju](https://en.wikipedia.org/wiki/Renju) and their variants.
+
+
+
