@@ -2,4 +2,6 @@
 
 
 ### Content
-* [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Content#Dice)
+* [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
+* Chess pieces
+* Other pieces
