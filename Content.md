@@ -58,3 +58,11 @@ Generates random values from 1 to 12 when rolled or placed on the board.
 
 Commonly used to play [tabletop role-playing games](https://en.wikipedia.org/wiki/Tabletop_role-playing_game).
 
+
+
+## D20 Dice
+<img src="https://i.imgur.com/oYTRT6E.png" width="128" />
+
+Generates random values from 1 to 20 when rolled or placed on the board.
+
+Commonly used to play [tabletop role-playing games](https://en.wikipedia.org/wiki/Tabletop_role-playing_game).
