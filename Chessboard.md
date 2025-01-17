@@ -12,5 +12,3 @@ Sizes:
 * 7 x 7
 * 8 x 8
 * 10 x 10
-
-_Sidebar.md
