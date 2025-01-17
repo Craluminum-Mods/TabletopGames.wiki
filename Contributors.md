@@ -1,0 +1,6 @@
+* [NiclAss](https://mods.vintagestory.at/show/user/251037af4f27ff395ce6): Schematic texture with knight chess piece
+* [SaltyWater](https://mods.vintagestory.at/show/user/f9a030f51969cf667ad2): Code consultation
+* [pizza2004](https://mods.vintagestory.at/show/user/6614eae06dc7846fd442): Code consultation
+* [Apache](https://mods.vintagestory.at/show/user/a1ce73d48f6d5aa5db48): Math and code consultation
+* [Melchior](https://mods.vintagestory.at/show/user/63f58b43cd1e2ee36189): Code consultation
+* [DArkHekRoMaNT](https://mods.vintagestory.at/show/user/614da343a4ac0ce99f63): Code consultation
