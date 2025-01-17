@@ -4,7 +4,7 @@ Used to play [Chess](https://en.wikipedia.org/wiki/Chess) and [Checkers](https:/
 
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
-Size can be changed in _**tool modes**_.
+Board size can be changed in _**tool modes**_.
 
 Sizes:
 * 5 x 5
