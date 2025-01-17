@@ -4,7 +4,7 @@ Used to play [Shogi](https://en.wikipedia.org/wiki/Shogi) and its variants.
 
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
-Board size can be changed in _**tool modes**_.
+Board size and color of the lines can be changed in _**tool modes**_.
 
 Sizes:
 * 9 x 9
