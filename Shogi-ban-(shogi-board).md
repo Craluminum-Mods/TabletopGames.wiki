@@ -1,0 +1,10 @@
+<img src="https://i.imgur.com/8TdcuGe.png" width="384" />
+
+Used to play [Shogi](https://en.wikipedia.org/wiki/Shogi) and its variants.
+
+Can be made from any wood or stone using in-world crafting crafting mechanic.
+
+Board size can be changed in _**tool modes**_.
+
+Sizes:
+* 9 x 9
