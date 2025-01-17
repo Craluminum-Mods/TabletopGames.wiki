@@ -10,8 +10,6 @@ Can be used for [tabletop role-playing games](https://en.wikipedia.org/wiki/Tabl
 Also known as D6 dice. 
 Generates random values from 1 to 6 when rolled or placed on the board.
 
-Commonly used to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon).
-
 
 
 ### Doubling Dice
@@ -19,6 +17,8 @@ Commonly used to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon).
 
 Also known as D6 dice.
 Generates random values from 2, 4, 8, 16, 32, or 64 when rolled or placed on the board.
+
+Commonly used to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon).
 
 
 
