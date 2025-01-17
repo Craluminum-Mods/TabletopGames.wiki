@@ -8,8 +8,8 @@
   * [Backgammon board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Backgammon-board)
   * [Chessboard / checkerboard](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chessboard)
   * [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
-  * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
   * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
+  * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * Pieces
   * [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
