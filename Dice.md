@@ -1,6 +1,6 @@
 Can be made from any wood or stone by using [Tabletop pieces Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic#tabletop-pieces-schematic).
 
-Has animations that can be disabled in [config](https://github.com/Craluminum-Mods/TabletopGames/wiki/Config-client).
+Has animations that can be disabled in [config](https://github.com/Craluminum-Mods/TabletopGames/wiki/Config-%E2%80%90-Clientt).
 
 Die type and color of the dots or numbers can be changed in _**tool modes**_.
 
