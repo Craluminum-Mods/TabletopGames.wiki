@@ -1,5 +1,6 @@
 
 
+<img src="https://i.imgur.com/UqAVVfe.gif" width="400" />
 
 ## Tabletop pieces schematic
 <img src="https://i.imgur.com/gdk1p1t.png" width="128" />
