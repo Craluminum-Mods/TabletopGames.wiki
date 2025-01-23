@@ -1,5 +1,5 @@
 * [NiclAss](https://mods.vintagestory.at/show/user/251037af4f27ff395ce6): Tabletop pieces schematic texture, German translation
-* [Laerinok](https://mods.vintagestory.at/show/user/4fb78b639957e9214d82): French localization
+* [Laerinok](https://mods.vintagestory.at/show/user/4fb78b639957e9214d82): French translation
 * [SaltyWater](https://mods.vintagestory.at/show/user/f9a030f51969cf667ad2): Code consultation
 * [pizza2004](https://mods.vintagestory.at/show/user/6614eae06dc7846fd442): Code consultation
 * [Apache](https://mods.vintagestory.at/show/user/a1ce73d48f6d5aa5db48): Math and code consultation
