@@ -11,6 +11,9 @@
 * ### Pieces
   * [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
+* ### Equipment
+  * [Go bowls and lids](https://github.com/Craluminum-Mods/TabletopGames/wiki/Go-bowl)
+  * [Shogi stands](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-stand)
 * ### Other items
   * [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
   * [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
