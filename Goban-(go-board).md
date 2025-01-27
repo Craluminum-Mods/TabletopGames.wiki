@@ -2,6 +2,10 @@
 
 Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.wikipedia.org/wiki/Gomoku), [Renju](https://en.wikipedia.org/wiki/Renju) and their variants.
 
+Equipment:
+* [Go stones](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces#go-stone)
+* [Bowls](https://github.com/Craluminum-Mods/TabletopGames/wiki/Go-bowl)
+
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
 Board size and color of the lines can be changed in _**tool modes**_.
