@@ -2,6 +2,9 @@
 
 Used to play [Chess](https://en.wikipedia.org/wiki/Chess) and [Checkers](https://en.wikipedia.org/wiki/Checkers).
 
+Equipment:
+* [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces#chess-piece)
+
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
 Board size can be changed in _**tool modes**_.
