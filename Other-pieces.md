@@ -4,6 +4,13 @@ Type of some pieces can be changed in _**tool modes**_.
 
 
 
+### Chess piece
+<img src="https://i.imgur.com/Y3RcetN.png" width="128" />
+
+Used to play [Chess](https://en.wikipedia.org/wiki/Chess) and its variants.
+
+
+
 ### Checker piece
 <img src="https://i.imgur.com/PPDxxQv.png" width="128" />
 
