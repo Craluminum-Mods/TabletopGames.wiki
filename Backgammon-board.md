@@ -2,6 +2,9 @@
 
 Used to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon) and its variants.
 
+Equipment:
+* [Checker pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces#checker-piece)
+
 Can be made from any wood or stone using in-world crafting crafting mechanic.
 
 Colors of the drawings can be changed in _**tool modes**_.
