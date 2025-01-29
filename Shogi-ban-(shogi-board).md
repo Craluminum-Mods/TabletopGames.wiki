@@ -3,6 +3,7 @@
 Used to play [Shogi](https://en.wikipedia.org/wiki/Shogi) and its variants.
 
 Equipment:
+* [Shogi pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces#shogi-piece)
 * [Stand](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-stand)
 
 Can be made from any wood or stone using in-world crafting crafting mechanic.
