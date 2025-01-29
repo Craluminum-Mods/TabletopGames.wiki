@@ -9,7 +9,6 @@
   * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
   * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * ### Pieces
-  * [Chess pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chess-pieces)
   * [other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * ### Equipment
   * [Go bowls and lids](https://github.com/Craluminum-Mods/TabletopGames/wiki/Go-bowl)
