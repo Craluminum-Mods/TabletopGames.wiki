@@ -23,6 +23,8 @@ Used to play [Checkers](https://en.wikipedia.org/wiki/Checkers) and [Backgammon]
 
 Used to play [Go](https://en.wikipedia.org/wiki/Go_(game)), [Gomoku](https://en.wikipedia.org/wiki/Gomoku), [Renju](https://en.wikipedia.org/wiki/Renju), [Nine men's morris](https://en.wikipedia.org/wiki/Nine_men%27s_morris) and their variants.
 
+Can be also placed on chessboard.
+
 
 
 ### Shogi piece
