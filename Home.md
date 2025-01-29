@@ -8,8 +8,7 @@
   * [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
   * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
   * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
-* ### Pieces
-  * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
+* ### [Pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * ### Equipment
   * [Go bowls and lids](https://github.com/Craluminum-Mods/TabletopGames/wiki/Go-bowl)
   * [Shogi stands](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-stand)
