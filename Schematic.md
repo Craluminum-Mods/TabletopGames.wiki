@@ -11,6 +11,7 @@ Pieces are created in _**tool modes**_.
 
 Used for creating:
 * [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
-* [Pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
+* [Chiseled pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-piece)
+* [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * [Equipment](https://github.com/Craluminum-Mods/TabletopGames/wiki#equipment)
 
