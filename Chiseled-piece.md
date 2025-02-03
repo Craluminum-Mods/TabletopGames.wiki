@@ -7,3 +7,5 @@ By default, additional 6 chiseled blocks can be added above and 2 below main chi
 To change this limit, use following commands:
 * `/worldconfig tabletopgames_chiseledPieceMaxUp`: Sets the maximum number of chiseled blocks that can be added above
 * `/worldconfig tabletopgames_chiseledPieceMaxDown`: Sets the maximum number of chiseled blocks that can be added below
+
+Highly recommended to use [Automatic chiselling](https://mods.vintagestory.at/autochisel) mod
