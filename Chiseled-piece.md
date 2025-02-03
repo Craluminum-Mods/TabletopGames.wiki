@@ -8,4 +8,4 @@ To change this limit, use following commands:
 * `/worldconfig tabletopgames_chiseledPieceMaxUp`: Sets the maximum number of chiseled blocks that can be added above
 * `/worldconfig tabletopgames_chiseledPieceMaxDown`: Sets the maximum number of chiseled blocks that can be added below
 
-Highly recommended to use [Automatic chiselling](https://mods.vintagestory.at/autochisel) and/or [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) mods for making chiseled pieces
+(Optional) Highly recommended to use [Automatic chiselling](https://mods.vintagestory.at/autochisel) and/or [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) mods for making chiseled pieces
