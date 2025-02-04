@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/tcChXpo.gif" width="384" />
+
 Chiseled pieces can be made from chiseled blocks using a [schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic).
 
 Chiseled pieces inherit the name of the main chiseled block, if it has one. Otherwise, the default name is used.
