@@ -1,4 +1,4 @@
-<img src="PLACEHOLDER" width="384" />
+<img src="https://i.imgur.com/bSL95BF.png" width="384" />
 
 A dedicated space for rolling dice.
 
