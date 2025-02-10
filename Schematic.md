@@ -1,11 +1,7 @@
-
-
 <img src="https://i.imgur.com/UqAVVfe.gif" width="400" />
 
 ## Tabletop pieces schematic
 <img src="https://i.imgur.com/gdk1p1t.png" width="128" />
-
-Made by interacting with any pigment on parchment placed on the ground.
 
 Pieces are created in _**tool modes**_.
 
@@ -15,3 +11,5 @@ Used for creating:
 * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * [Equipment](https://github.com/Craluminum-Mods/TabletopGames/wiki#equipment)
 
+## How to obtain
+Made by interacting with any pigment on parchment placed on the ground.
