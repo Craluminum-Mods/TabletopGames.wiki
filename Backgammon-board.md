@@ -5,6 +5,7 @@ Used to play [Backgammon](https://en.wikipedia.org/wiki/Backgammon) and its vari
 Equipment:
 * [Checker pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces#checker-piece)
 
-Can be made from any wood or stone using in-world crafting crafting mechanic.
-
 Colors of the drawings can be changed in _**tool modes**_.
+
+## How to obtain
+Can be made from any wood or stone using in-world crafting crafting mechanic.
