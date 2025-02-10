@@ -1,8 +1,6 @@
-Can be made from any wood, stone, mineral, meteteorite and flint by using [Tabletop pieces Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic#tabletop-pieces-schematic).
-
 Type of some pieces can be changed in _**tool modes**_.
 
-
+Can be made from any wood, stone, mineral, meteteorite and flint by using [Tabletop pieces Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic#tabletop-pieces-schematic).
 
 ### Chess piece
 <img src="https://i.imgur.com/Y3RcetN.png" width="128" />
