@@ -6,9 +6,10 @@ Equipment:
 * [Shogi pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces#shogi-piece)
 * [Stands](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-stand)
 
-Can be made from any wood or stone using in-world crafting crafting mechanic.
-
 Board size and color of the lines can be changed in _**tool modes**_.
 
 Sizes:
 * 9 x 9
+
+## How to obtain
+Can be made from any wood or stone using in-world crafting crafting mechanic.
