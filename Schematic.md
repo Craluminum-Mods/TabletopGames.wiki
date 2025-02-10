@@ -1,5 +1,4 @@
-
-## Tabletop pieces schematic
+### Tabletop pieces schematic
 <img src="https://i.imgur.com/gdk1p1t.png" width="128" />
 
 Pieces are created in _**tool modes**_.
