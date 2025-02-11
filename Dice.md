@@ -52,7 +52,7 @@ Generates random values from 0 to 9 when rolled or placed on the board.
 
 
 
-### D10 Percentage Dice
+### D10 Percentile Dice
 <img src="https://i.imgur.com/RiIwAed.png" width="128" />
 
 Generates random values from 00 to 90 when rolled or placed on the board.
