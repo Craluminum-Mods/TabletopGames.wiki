@@ -45,6 +45,20 @@ Generates random values from 1 to 8 when rolled or placed on the board.
 
 
 
+### D10 Dice
+<img src="https://i.imgur.com/p6EtsXs.png" width="128" />
+
+Generates random values from 0 to 9 when rolled or placed on the board.
+
+
+
+### D10 Percentage Dice
+<img src="https://i.imgur.com/RiIwAed.png" width="128" />
+
+Generates random values from 00 to 90 when rolled or placed on the board.
+
+
+
 ### D12 Dice
 <img src="https://i.imgur.com/j540TQ9.png" width="128" />
 
