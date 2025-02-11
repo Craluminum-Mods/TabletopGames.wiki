@@ -10,6 +10,7 @@ Can be used for [tabletop role-playing games](https://en.wikipedia.org/wiki/Tabl
 <img src="https://imgur.com/UeS9fz6.png" width="128" />
 
 Also known as D6 dice with dots. 
+
 Rolls a random number from 1 to 6.
 
 
