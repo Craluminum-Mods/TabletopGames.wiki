@@ -1,4 +1,4 @@
-## How To Obtain
+## How to obtain
 Chiseled boards can be made from chiseled blocks using a [schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic).
 
 ## Name
