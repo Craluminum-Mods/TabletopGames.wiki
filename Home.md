@@ -3,14 +3,14 @@
 ## Content
 * ### [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
 * ### Boards
-  * [Chiseled board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-board)
+  * [Custom board (chiseled)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-board)
   * [Backgammon board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Backgammon-board)
   * [Chessboard / checkerboard](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chessboard)
   * [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
   * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
   * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * ### Pieces
-  * [Chiseled piece](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-piece)
+  * [Custom piece (chiseled)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-piece)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * ### Equipment
   * [Go bowls and lids](https://github.com/Craluminum-Mods/TabletopGames/wiki/Go-bowl)
