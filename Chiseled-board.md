@@ -8,7 +8,7 @@ Inherits the name of the main chiseled block, if it has one. Otherwise, the defa
 First chiseled block defines **hitboxes** (slots) for board interactions.
 
 ## Textures (model)
-Second chiseled block defines **textures** (model) of the board. If missing, then **textures** of the first chiseled block are used instead.
+Second chiseled block defines **textures** (model) of the board. If missing, then **textures** of the first chiseled block are used.
 
 ## Additional information
 (Optional) Highly recommended to use [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) and/or [Automatic chiselling](https://mods.vintagestory.at/autochisel) mods for making chiseled boards.
