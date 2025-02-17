@@ -17,7 +17,7 @@ Inherits the name of the main chiseled block, if it has one. Otherwise, the defa
 ## Scaling
 Can be scaled up or down using tool modes.
 
-Scale up limit is 5x and scale down limit is 0.25x
+Scale up limit is **5x** and scale down limit is **0.25x**
 
 ## Additional information
 (Optional) Highly recommended to use [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) and/or [Automatic chiselling](https://mods.vintagestory.at/autochisel) mods for making chiseled pieces.
