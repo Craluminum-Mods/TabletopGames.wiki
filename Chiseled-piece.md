@@ -11,8 +11,8 @@ To change this limit, use following commands:
 (Optional) Highly recommended to use [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) and/or [Automatic chiselling](https://mods.vintagestory.at/autochisel) mods for making chiseled pieces.
 
 Examples:
-<p float="left">
+
 <img src="https://i.imgur.com/ogtl5qM.png" width="384" />
-<img src="https://i.imgur.com/8dfKEs2.png" width="384" /></p>
+<img src="https://i.imgur.com/8dfKEs2.png" width="384" />
 <img src="https://i.imgur.com/rk5Vqaf.png" width="384" />
 <img src="https://i.imgur.com/Hpmt5UL.png" width="384" />
