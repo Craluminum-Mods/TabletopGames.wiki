@@ -15,7 +15,7 @@ To change this limit, use following commands:
 Inherits the name of the main chiseled block, if it has one. Otherwise, the default name is used.
 
 ## Scaling
-Scaling can be changed using tool modes. Upper limit is **5x** and lower is **0.25x**
+Scaling can be changed using tool modes. Upper limit is **5x** and lower limit is **0.25x**
 
 ## Additional information
 (Optional) Highly recommended to use [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) and/or [Automatic chiselling](https://mods.vintagestory.at/autochisel) mods for making chiseled pieces.
