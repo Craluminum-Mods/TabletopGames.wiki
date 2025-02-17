@@ -3,6 +3,7 @@
 ## Content
 * ### [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
 * ### Boards
+  * [Chiseled board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-board)
   * [Backgammon board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Backgammon-board)
   * [Chessboard / checkerboard](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chessboard)
   * [Goban (go board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Goban-(go-board))
