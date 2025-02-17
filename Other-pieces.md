@@ -14,7 +14,7 @@ Used to play [Chess](https://en.wikipedia.org/wiki/Chess) and its variants.
 
 Used to play [Checkers](https://en.wikipedia.org/wiki/Checkers) and [Backgammon](https://en.wikipedia.org/wiki/Backgammon).
 
-
+<img src="https://i.imgur.com/vsVxh3I.gif" width="256" />
 
 ### Go stone
 <img src="https://i.imgur.com/ADxguPV.png" width="128" />
