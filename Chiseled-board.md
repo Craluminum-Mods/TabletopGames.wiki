@@ -2,8 +2,9 @@ Chiseled boards can be made from chiseled blocks using a [schematic](https://git
 
 Inherits the name of the main chiseled block, if it has one. Otherwise, the default name is used.
 
-First chiseled block defines hitboxes (slots) for board interactions.
-Second chiseled block defines textures (model) of the board. If missing, then textures of the first chiseled block are used instead.
+First chiseled block defines **hitboxes** (slots) for board interactions.
+
+Second chiseled block defines **textures** (model) of the board. If missing, then **textures** of the first chiseled block are used instead.
 
 (Optional) Highly recommended to use [QP's Chisel Tools](https://mods.vintagestory.at/chiseltools) and/or [Automatic chiselling](https://mods.vintagestory.at/autochisel) mods for making chiseled boards.
 
