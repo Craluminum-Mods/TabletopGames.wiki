@@ -1,5 +1,3 @@
-<img src="https://i.imgur.com/HQ6UdIA.gif" width="128" />
-
 Can be made from any wood, stone, metal, mineral, meteorite and flint by using [Tabletop pieces Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic#tabletop-pieces-schematic).
 
 Has animation that can be disabled in [config](https://github.com/Craluminum-Mods/TabletopGames/wiki/Config-%E2%80%90-Client).
