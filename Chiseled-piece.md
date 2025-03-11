@@ -25,3 +25,4 @@ Scaling can be changed using tool modes. Upper limit is **5x** and lower limit i
 <img src="https://i.imgur.com/8dfKEs2.png" width="384" />
 <img src="https://i.imgur.com/rk5Vqaf.png" width="384" />
 <img src="https://i.imgur.com/Hpmt5UL.png" width="384" />
+<img src="https://i.imgur.com/tcChXpo.gif" width="384" />
