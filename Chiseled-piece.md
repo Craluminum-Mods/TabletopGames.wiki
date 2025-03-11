@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/tcChXpo.gif" width="384" />
+
 ## How to obtain
 Chiseled pieces can be made from chiseled blocks using a [schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic).
 
@@ -25,4 +27,3 @@ Scaling can be changed using tool modes. Upper limit is **5x** and lower limit i
 <img src="https://i.imgur.com/8dfKEs2.png" width="384" />
 <img src="https://i.imgur.com/rk5Vqaf.png" width="384" />
 <img src="https://i.imgur.com/Hpmt5UL.png" width="384" />
-<img src="https://i.imgur.com/tcChXpo.gif" width="384" />
