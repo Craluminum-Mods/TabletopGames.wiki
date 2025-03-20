@@ -17,6 +17,9 @@
   * [Shogi stands](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-stand)
   * [Dice tray](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice-tray)
 * ### Other Items
+  * Playing Cards (**WIP**)
+  * Consumables (**WIP**)
+  * Shuffler (**WIP**)
   * [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
   * [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
 
