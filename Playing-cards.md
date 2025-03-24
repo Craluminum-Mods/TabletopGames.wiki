@@ -1,7 +1,7 @@
 Used to play card games. Stackable.
 
-## Made from
-Blank cards
+## Obtaining
+Made from blank cards
 
 ## Types
 
