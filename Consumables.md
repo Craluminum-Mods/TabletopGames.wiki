@@ -1,4 +1,4 @@
-Here is listed every consumable item from the mod.
+List of every consumable item from the mod.
 
 ## A pack of cards in Vintage Story style
 <img src="https://github.com/user-attachments/assets/202f4b37-ee55-40b7-8160-3f071b5fdd3b" width="128" />
