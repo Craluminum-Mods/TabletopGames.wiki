@@ -10,7 +10,7 @@
   * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
   * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * ### Pieces
-  * [Playing Cards]♠️♥️♣️♦️(https://github.com/Craluminum-Mods/TabletopGames/wiki/Playing-cards) (**WIP**)
+  * [Playing Cards](https://github.com/Craluminum-Mods/TabletopGames/wiki/Playing-cards) ♠️♥️♣️♦️ (**WIP**)
   * [Custom piece(chiseled)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-piece)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * ### Equipment
