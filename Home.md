@@ -21,6 +21,7 @@
 * ### Other Items
   * [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
   * [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
+  * [Blank card](https://github.com/Craluminum-Mods/TabletopGames/wiki/Blank-card)
   * [Consumables](https://github.com/Craluminum-Mods/TabletopGames/wiki/Consumables) (**WIP**)
 ## Crafting mechanics
   * [In-world crafting](https://github.com/Craluminum-Mods/TabletopGames/wiki/In-world-crafting)
