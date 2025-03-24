@@ -8,5 +8,6 @@ A [shufflable](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shufflable)
 
 ### Bag for shuffling
 
-Has 256 slots.
 // image
+
+Has 256 slots.
