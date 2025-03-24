@@ -1,5 +1,9 @@
 Used to play card games. Stackable.
 
+// image with front face
+
+// image with back face
+
 ## Obtaining
 Made from blank cards
 
