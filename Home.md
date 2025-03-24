@@ -10,19 +10,18 @@
   * [Nine Men's Morris board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Nine-mens-morris-board)
   * [Shogi ban (shogi board)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-ban-(shogi-board))
 * ### Pieces
+  * [Playing Cards](https://github.com/Craluminum-Mods/TabletopGames/wiki/Playing-cards) (**WIP**)
   * [Custom piece (chiseled)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Chiseled-piece)
   * [Other pieces](https://github.com/Craluminum-Mods/TabletopGames/wiki/Other-pieces)
 * ### Equipment
   * [Go bowls and lids](https://github.com/Craluminum-Mods/TabletopGames/wiki/Go-bowl)
   * [Shogi stands](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shogi-stand)
   * [Dice tray](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice-tray)
-* ### Other Items
-  * [Playing Cards](https://github.com/Craluminum-Mods/TabletopGames/wiki/Playing-cards) (**WIP**)
-  * [Consumables](https://github.com/Craluminum-Mods/TabletopGames/wiki/Consumables) (**WIP**)
   * [Shuffler](https://github.com/Craluminum-Mods/TabletopGames/wiki/Shuffler) (**WIP**)
+* ### Other Items
   * [Schematic](https://github.com/Craluminum-Mods/TabletopGames/wiki/Schematic)
   * [Generic game board (not functional)](https://github.com/Craluminum-Mods/TabletopGames/wiki/Generic-game-board)
-
+  * [Consumables](https://github.com/Craluminum-Mods/TabletopGames/wiki/Consumables) (**WIP**)
 ## Crafting mechanics
   * [In-world crafting](https://github.com/Craluminum-Mods/TabletopGames/wiki/In-world-crafting)
   * [Advanced tool modes](https://github.com/Craluminum-Mods/TabletopGames/wiki/Advanced-tool-modes)
