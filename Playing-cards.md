@@ -2,11 +2,11 @@ Used to play card games. Stackable.
 
 Front face:
 
-<img src="https://github.com/user-attachments/assets/6e188a84-d478-4f6f-adb6-d72b300b7ab7" width="256" />
+<img src="https://github.com/user-attachments/assets/6e188a84-d478-4f6f-adb6-d72b300b7ab7" width="128" />
 
 Back face (2 cards):
 
-<img src="https://github.com/user-attachments/assets/090e2c21-8e62-444a-9446-aa55c162bcf1" width="256" />
+<img src="https://github.com/user-attachments/assets/090e2c21-8e62-444a-9446-aa55c162bcf1" width="128" />
 
 ## Obtaining
 Made from blank cards
