@@ -6,3 +6,4 @@
 * [Melchior](https://mods.vintagestory.at/show/user/63f58b43cd1e2ee36189): Code consultation
 * [DArkHekRoMaNT](https://mods.vintagestory.at/show/user/614da343a4ac0ce99f63): Code consultation
 * [Xorberax](https://mods.vintagestory.at/show/user/f1ef586529b027567c59): Code consultation, math (helped with mesh for 'fan of cards')
+* [Gengaroshi](https://github.com/Gengaroshi): Polish translation
