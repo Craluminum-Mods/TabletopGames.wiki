@@ -1,4 +1,4 @@
-Read [this](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) first to make sure you understand how types work.
+Read [this](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/Attribute%E2%80%90based-Matching) first to understand how types work.
 
 ## Setup basic stuff
 
