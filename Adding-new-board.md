@@ -7,7 +7,7 @@ Create json file of your board, then add folllowing classes:
 "entityClass": "TabletopGames.Board"
 ```
 
-To setup custom shape, textures, name and description, read [Attribute Rendering Library wiki](https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki).
+To setup custom shape, textures, name and description, read [https://github.com/Craluminum-Mods/AttributeRenderingLibrary/wiki/How-to-add-support-for-modded-blocks).
 
 In `entityBehaviors: [ ]` (add one if there is none), add the following behavior:
 
