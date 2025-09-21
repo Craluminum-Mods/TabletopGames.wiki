@@ -76,17 +76,17 @@ For example, if your board is 8x8, you need to do the following:
             "size-8x8": {
                 "quantitySlots": 64,
                 "size": { "x": 8, "y": 8 },
-                // used to set piece placement on the board with .tfedit
-                "slotYRange": { "x": 0, "y": 0.5 },
-                "attributeTransformCode": "onMyBoardTransform"
                 // the height of the board for correct piece placement
+                "slotYRange": { "x": 0, "y": 0.5 },
+                // used to set piece placement on the board with .tfedit
+                "attributeTransformCode": "onMyBoardTransform"
             }
         }
     }
 }
 ```
 
-If you want to setup custom hitboxes for each slot, use `slotsHitBoxes`:
+If you want to setup custom hitboxes for each slot, use `slotsHitBoxes` property:
 
 ```jsonc
 {
@@ -110,3 +110,4 @@ If you want to setup custom hitboxes for each slot, use `slotsHitBoxes`:
     }
 }
 ```
+Or use backgammon board [as example](https://github.com/Craluminum-Mods/TabletopGames/blob/6ac8c85a46726f6d7b4c5c004a7a09ca59081a76/TabletopGames/assets/tabletopgames/blocktypes/board/backgammonboard.json#L168-L178).
