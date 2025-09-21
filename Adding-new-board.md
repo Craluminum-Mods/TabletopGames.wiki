@@ -27,8 +27,13 @@ In `behaviors: [ ]` (add one if there is none), add the following behaviors:
 {
     "name": "TabletopGames.BoardTags",
     "properties": {
-        "tabletopTags": {
-        }
+        "tabletopTags": { }
+    }
+},
+{
+    "name": "TabletopGames.BoardData",
+    "properties": {
+        "boardData": { }
     }
 }
 ```
