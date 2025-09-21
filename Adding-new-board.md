@@ -63,12 +63,12 @@ In `behaviors: [ ]` (add one if there is none), add the following behaviors:
 }
 ```
 
-Properties of `TabletopGames.BoardData` and `TabletopGames.BoardTags` are empty for now, we will setup them in the next examples.
+Properties of `BoardData` and `BoardTags` are empty for now, we will setup them in the next examples.
 
 ## Setup BoardData
 
-In TabletopGames.BoardData behavior, in order to make our board functional, we need to initialize some of the properties.
-For example, if your board is 8x8, you need to do the following:
+In order to make our board functional, we need to initialize some of the properties.
+For example, if your board is 8x8, you need to do the following in `TabletopGames.BoardData` behavior:
 
 ```jsonc
 {
@@ -88,7 +88,7 @@ For example, if your board is 8x8, you need to do the following:
 }
 ```
 
-If you want to setup custom hitboxes for each slot, use `slotsHitBoxes` property:
+To setup custom hitboxes for each slot, use `slotsHitBoxes` property:
 
 ```jsonc
 {
@@ -129,6 +129,31 @@ For example, to make first and last slot random, do the following:
 }
 ```
 
+Note, that you can also use regex instead of plain numbers, like [here](https://github.com/Craluminum-Mods/TabletopGames/blob/6ac8c85a46726f6d7b4c5c004a7a09ca59081a76/TabletopGames/assets/tabletopgames/blocktypes/board/backgammonboard.json#L175)
+
 For more examples on `slotsHitBoxes` and `slotTypes,` see backgammon board's json [as example](https://github.com/Craluminum-Mods/TabletopGames/blob/6ac8c85a46726f6d7b4c5c004a7a09ca59081a76/TabletopGames/assets/tabletopgames/blocktypes/board/backgammonboard.json#L168-L178).
 
 ## Setup BoardTags
+
+In order to be able to place any pieces, we need to fill `boardTags` property in `TabletopGames.BoardTags` behavior.
+
+For example, to make first and last slot accept <u>dice</u> and rest of the slots to accept pieces suitable for backgammon, do the following:
+
+```jsonc
+{
+    "name": "TabletopGames.BoardTags",
+    "properties": {
+        "tabletopTags": {
+            "size-8x8": {
+                "tagsPerSlot": {
+                    "0": ["dice"],
+                    "63": ["dice"],
+                    "*": ["backgammon"]
+                }
+            }
+        }
+    }
+}
+```
+
+Note, that you can also use regex instead of plain numbers, like [here](https://github.com/Craluminum-Mods/TabletopGames/blob/6ac8c85a46726f6d7b4c5c004a7a09ca59081a76/TabletopGames/assets/tabletopgames/blocktypes/board/backgammonboard.json#L160)
