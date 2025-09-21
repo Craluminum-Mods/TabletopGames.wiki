@@ -98,7 +98,7 @@ If you want to setup custom hitboxes for each slot, use `slotsHitBoxes` property
                 "quantitySlots": 64,
                 "attributeTransformCode": "onMyBoardTransform",
                 "slotsHitBoxes": [
-                    // you need to do something like that for all 64 slots in this case 
+                    // you need to do something like that for all 64 slots in this case
                     // { "x1": 0.8941, "y1": 0, "z1": 0.7659, "x2": 0.956, "y2": 0.0313, "z2": 0.825 },
                     // { "x1": 0.8941, "y1": 0, "z1": 0.7068, "x2": 0.956, "y2": 0.0313, "z2": 0.7659 },
                     // { "x1": 0.8941, "y1": 0, "z1": 0.6477, "x2": 0.956, "y2": 0.0313, "z2": 0.7068 },
@@ -110,4 +110,23 @@ If you want to setup custom hitboxes for each slot, use `slotsHitBoxes` property
     }
 }
 ```
-Or use backgammon board [as example](https://github.com/Craluminum-Mods/TabletopGames/blob/6ac8c85a46726f6d7b4c5c004a7a09ca59081a76/TabletopGames/assets/tabletopgames/blocktypes/board/backgammonboard.json#L168-L178).
+
+You can also limit how pieces behave in each slot with `slotTypes` property.
+There are two slot types to choose from:
+
+-   `Normal`: default behavior
+-   `Random`: used for dice to trigger their `roll` behavior.
+
+For example, to make first and last slot random, do the following:
+
+```jsonc
+"slotTypes": {
+    "0": "Random", // slot 1
+    "63": "Random", // slot 64
+    "*": "Normal"
+}
+```
+
+For more examples on `slotsHitBoxes` and `slotTypes,` see backgammon board's json [as example](https://github.com/Craluminum-Mods/TabletopGames/blob/6ac8c85a46726f6d7b4c5c004a7a09ca59081a76/TabletopGames/assets/tabletopgames/blocktypes/board/backgammonboard.json#L168-L178).
+
+## Setup BoardTags
