@@ -1,9 +1,9 @@
 [Contributors](https://github.com/Craluminum-Mods/TabletopGames/wiki/Contributors)
 
 ## Modding
-* ### [Adding new board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-board)
-* ### [Adding new board piece](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-board-piece)
-* ### [Adding new playing card](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-playing-card)
+### [Adding new board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-board)
+### [Adding new board piece](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-board-piece)
+### [Adding new playing card](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-playing-card)
 
 ## Content
 * ### [Dice](https://github.com/Craluminum-Mods/TabletopGames/wiki/Dice)
