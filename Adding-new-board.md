@@ -1,39 +1,112 @@
+## Setup basic stuff
+
 Create json file of your board, then add folllowing classes:
+
 ```json
 "class": "TabletopGames.BlockBoard",
 "entityClass": "TabletopGames.Board"
 ```
+
 In `entityBehaviors: [ ]` (add one if there is none), add the following behavior:
+
 ```jsonc
+{ "name": "TabletopGames.BoardSelection" },
 { "name": "TabletopGames.BoardInteractions" },
 { "name": "TabletopGames.BoardPreviewRenderer" } // adds 3D preview for held piece
 ```
-If your board needs extra non-interactable selection, add the following behavior to `entityBehaviors`:
+
+If your board needs extra non-interactable selection, add `extraSelectionBoxes` property to `TabletopGames.BoardSelection` in `entityBehaviors`:
+
 ```jsonc
 {
     "name": "TabletopGames.BoardSelection",
     "properties": {
         "extraSelectionBoxes": {
             "*": [
-                // like selectionBoxes you get from .bsedit
+                // selection boxes you get from .bsedit
             ]
         }
     }
 }
 ```
+
+In order to make our block visible in creative inventory and handbook, we need to add the following in `creativeinventoryStacks: [ ]` (add one if there is none):
+
+```jsonc
+{
+    "tabs": ["general", "decorative"],
+    "stacks": [
+        // note, that you can as many types in attributes as you want
+        // using size as a type here is just arbitrary
+        { "type": "block", "code": "myboardname", "attributes": { "types": { "size": "8x8" } } }
+    ]
+}
+```
+
 In `behaviors: [ ]` (add one if there is none), add the following behaviors:
+
 ```json
 { "name": "BlockEntityInteract" },
+{
+    "name": "TabletopGames.BoardData",
+    "properties": {
+        "boardData": { }
+    }
+},
 {
     "name": "TabletopGames.BoardTags",
     "properties": {
         "tabletopTags": { }
     }
-},
+}
+```
+
+Properties of `TabletopGames.BoardData` and `TabletopGames.BoardTags` are empty for now, we will setup them in the next examples.
+
+## Setup BoardData
+
+In TabletopGames.BoardData behavior, in order to make our board functional, we need to initialize some of the properties.
+For example, if your board is 8x8, you need to do the following:
+
+```jsonc
 {
     "name": "TabletopGames.BoardData",
     "properties": {
-        "boardData": { }
+        "boardData": {
+            "size-8x8": {
+                "quantitySlots": 64,
+                "size": { "x": 8, "y": 8 },
+                // used to set piece placement on the board with .tfedit
+                "slotYRange": { "x": 0, "y": 0.5 },
+                "attributeTransformCode": "onMyBoardTransform"
+                // the height of the board for correct piece placement
+            }
+        }
+    }
+}
+```
+
+If you want to setup custom hitboxes for each slot, use `slotsHitBoxes`:
+
+```jsonc
+{
+    "name": "TabletopGames.BoardData",
+    "properties": {
+        "boardData": {
+            "size-8x8": {
+                // note, that slotYRange and size won't work in this case
+                "quantitySlots": 64,
+                "attributeTransformCode": "onMyBoardTransform",
+                "slotsHitBoxes": [
+                    // you need to do something like that for all 64 slots in this case 
+                    // { "x1": 0.8941, "y1": 0, "z1": 0.7659, "x2": 0.956, "y2": 0.0313, "z2": 0.825 },
+                    // { "x1": 0.8941, "y1": 0, "z1": 0.7068, "x2": 0.956, "y2": 0.0313, "z2": 0.7659 },
+                    // { "x1": 0.8941, "y1": 0, "z1": 0.6477, "x2": 0.956, "y2": 0.0313, "z2": 0.7068 },
+                    // { "x1": 0.8941, "y1": 0, "z1": 0.5886, "x2": 0.956, "y2": 0.0313, "z2": 0.6477 }
+                    // ..
+                ]
+            }
+        }
     }
 }
 ```
