@@ -37,3 +37,69 @@ Games that you can play with existing content
 and many more
 
 
+***
+
+
+Games that you can play by chiseling your own custom pieces and boards
+
+- [Role-playing games](https://en.wikipedia.org/wiki/Tabletop_role-playing_game)
+
+- [Dungeons and Dragons (DnD)](https://en.wikipedia.org/wiki/Dungeons_%26_Dragons)
+
+- [Wargames](https://en.wikipedia.org/wiki/Wargaming)
+
+- [Warhammer 40K](https://en.wikipedia.org/wiki/Warhammer_40,000) (no super-detailed minis yet)
+
+- [BattleTech](https://en.wikipedia.org/wiki/Classic_BattleTech)
+
+- [Carcassonne](https://en.wikipedia.org/wiki/Carcassonne_(board_game))
+
+- [Kingdomino](https://en.wikipedia.org/wiki/Kingdomino)
+
+- [Kamisado](https://en.wikipedia.org/wiki/Kamisado)
+
+- [Quoridor](https://en.wikipedia.org/wiki/Quoridor)
+
+- [Shogi variants](https://en.wikipedia.org/wiki/Shogi_variant)
+
+- [Patolli](https://en.wikipedia.org/wiki/Patolli)
+
+- [Mensch ärgere Dich nicht](https://en.wikipedia.org/wiki/Mensch_%C3%A4rgere_Dich_nicht)
+
+- [Parcheesi](https://en.wikipedia.org/wiki/Parcheesi)
+
+- [Pachisi](https://en.wikipedia.org/wiki/Pachisi)
+
+- [Ludo](https://en.wikipedia.org/wiki/Ludo)
+
+- [Fanorona](https://en.wikipedia.org/wiki/Fanorona)
+
+- [Battleship (game)](https://en.wikipedia.org/wiki/Battleship_(game))
+
+- [Hounds and Jackals / Dogs and Jackals](https://en.wikipedia.org/wiki/Hounds_and_jackals)
+
+- [Senet](https://en.wikipedia.org/wiki/Senet)
+
+- [Royal Game of Ur](https://en.wikipedia.org/wiki/Royal_Game_of_Ur)
+
+- [Mancala](https://en.wikipedia.org/wiki/Mancala)
+
+- [Bao](https://en.wikipedia.org/wiki/Bao_(game))
+
+- [Tafl games (hnefatafl games)](https://en.wikipedia.org/wiki/Tafl_games)
+
+- Alea Evangelii
+
+- Ard Rí / Brandubh
+
+- Hnefatafl
+
+- Tablut
+
+- Tawlbwrdd
+
+- [Sternhalma (Chinese checkers)](https://en.wikipedia.org/wiki/Chinese_checkers)
+
+- [Jigsaw puzzle](https://en.wikipedia.org/wiki/Jigsaw_puzzle)
+
+- [Scrabble](https://en.wikipedia.org/wiki/Scrabble)
