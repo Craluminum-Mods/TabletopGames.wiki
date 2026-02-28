@@ -1,5 +1,9 @@
 [Contributors](https://github.com/Craluminum-Mods/TabletopGames/wiki/Contributors)
 
+[Roadmap](https://github.com/Craluminum-Mods/TabletopGames/wiki/Roadmap)
+
+[List of playable games](https://github.com/Craluminum-Mods/TabletopGames/wiki/List-of-playable-games)
+
 ## Modding
 * ### [Adding new board](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-board)
 * ### [Adding new board piece](https://github.com/Craluminum-Mods/TabletopGames/wiki/Adding-new-board-piece)
